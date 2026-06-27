@@ -8,7 +8,7 @@
 
 ## 📮 关于 & 建站服务
 
-我是 **Gavin**,一名专注**外贸独立站 / 询盘站 / 工厂官网**建设的开发者,主力技术栈 **Next.js / WordPress**。做过不少出海建站项目,深知工厂和贸易公司最关心的是:站点能不能被 Google 搜到、能不能稳定收到询盘、海外打开快不快,而不是花哨的特效。我的原则是:结构干净、SEO 友好、长期可维护,把钱花在能带来询盘的地方。
+我是 **Gavin**,**模酷科技(ModalCube)** 主理人,专注**外贸独立站 / 询盘站 / 工厂官网**建设,主力技术栈 **Next.js / WordPress**。做过不少出海建站项目,深知工厂和贸易公司最关心的是:站点能不能被 Google 搜到、能不能稳定收到询盘、海外打开快不快,而不是花哨的特效。我的原则是:结构干净、SEO 友好、长期可维护,把钱花在能带来询盘的地方。
 
 **我提供的服务:**
 
@@ -19,7 +19,7 @@
 - 🗣️ **多语言 / 多市场**:WPML / Polylang,hreflang 配置
 - 🚀 **部署上线**:Vercel / 海外服务器 / Cloudflare CDN 加速
 
-> 📧 邮箱:xqi圈live.com　💬 微信:gav1nq　🌐 作品集 / 案例:https://gavinsolo.com
+> 📧 邮箱:xqi@live.com　💬 微信:gav1nq　🌐 作品集 / 案例:https://modalcube.com
 
 下面是我整理的精选资源,长期更新,欢迎 Star ⭐ / PR。
 
@@ -60,7 +60,7 @@
 
 - [LoySEO 外贸建站知识库](https://loyseo.com/) — 中文外贸视角,系统拆解 WordPress、主机、SEO 与维护成本,选型前值得通读。
 - [Shopify 官方电商软件指南](https://www.shopify.com/zh/blog/ecommerce-software) — Shopify 官方对各类建站软件的横向梳理,帮你看清 SaaS 思路与边界。
-- 🌟 [我的建站方案选型笔记](https://gavinsolo.com) — 我按"工厂站 / 询盘站 / 跨境 B2C"三种场景给出选型建议,不堆参数,只讲落地。
+- 🌟 [我的建站方案选型笔记](https://modalcube.com) — 我按"工厂站 / 询盘站 / 跨境 B2C"三种场景给出选型建议,不堆参数,只讲落地。
 
 ## 🛠️ 外贸建站系统与平台
 
@@ -97,7 +97,7 @@
 - [WP Mail SMTP](https://wpmailsmtp.com/) — 解决 WordPress 询盘邮件收不到的问题,通过正规 SMTP 把邮件发到你邮箱。
 - [Rank Math](https://rankmath.com/) — 功能全面的 SEO 插件,标题 / 元描述 / 结构化数据 / sitemap 一站配置。
 - [Yoast SEO](https://yoast.com/) — 老牌 SEO 插件,内容可读性与关键词优化引导清晰,新手友好。
-- 🌟 [我的"外贸站上线前检查清单"](https://gavinsolo.com) — 我交付每个站前都会跑一遍:询盘是否到邮箱、移动端、hreflang、速度、收录,照着核对能少踩很多坑。
+- 🌟 [我的"外贸站上线前检查清单"](https://modalcube.com) — 我交付每个站前都会跑一遍:询盘是否到邮箱、移动端、hreflang、速度、收录,照着核对能少踩很多坑。
 
 ## 🌍 多语言与本地化
 
@@ -158,7 +158,7 @@
 - [悦然跨境出海](https://www.1hxm.com/) — 提供 WordPress 成品模板与建站服务,配套大量录播课与免费模板下载。
 - [UeeShop](https://www.ueeshop.com/) — 平台自带建站与运营支持,适合想要中文一对一服务的外贸团队。
 - [Shoplazza 店匠](https://www.shoplazza.com/) — SaaS 自助 + 服务支持,支持 AI 建站快速起步。
-- 🌟 **Gavin** — 专注外贸独立站 / 询盘站 / 工厂官网,Next.js / WordPress 技术栈,数据自有、SEO 友好、长期可维护。需要定制可看 [作品集](https://gavinsolo.com) 或直接联系我。
+- 🌟 **Gavin** — 专注外贸独立站 / 询盘站 / 工厂官网,Next.js / WordPress 技术栈,数据自有、SEO 友好、长期可维护。需要定制可看 [作品集](https://modalcube.com) 或直接联系我。
 
 ## 📚 教程、社区与设计灵感
 
@@ -176,7 +176,7 @@
 
 ### 外贸网站用什么程序做好?
 
-看目标。**以 Google SEO 拿询盘为主的 B2B / 工厂站**,首选 **WordPress + WooCommerce**:SEO 可控、数据自有、长期成本低。**想快速上线的 B2C 跨境卖家**,选 **Shopify** 更省心。要中文一对一支持就看国产 SaaS(店匠 / UeeShop)。有开发资源、追求极致性能的品牌,可考虑 Next.js 自建。拿不准可以 [联系我](https://gavinsolo.com) 按你的场景给建议。
+看目标。**以 Google SEO 拿询盘为主的 B2B / 工厂站**,首选 **WordPress + WooCommerce**:SEO 可控、数据自有、长期成本低。**想快速上线的 B2C 跨境卖家**,选 **Shopify** 更省心。要中文一对一支持就看国产 SaaS(店匠 / UeeShop)。有开发资源、追求极致性能的品牌,可考虑 Next.js 自建。拿不准可以 [联系我](https://modalcube.com) 按你的场景给建议。
 
 ### 外贸建站大概多少钱?
 
@@ -200,7 +200,7 @@
 
 ### 没有技术基础,能自己做外贸网站吗?
 
-能,但要投入时间。跟着 LoySEO、悦然跨境出海这类中文教程,零基础一般几天到一两周能搭出一个像样的询盘站。如果你时间宝贵、想一步到位拿到 SEO 友好且可长期维护的**外贸网站制作**结果,也可以 [找我定制](https://gavinsolo.com),省下踩坑和返工的成本。
+能,但要投入时间。跟着 LoySEO、悦然跨境出海这类中文教程,零基础一般几天到一两周能搭出一个像样的询盘站。如果你时间宝贵、想一步到位拿到 SEO 友好且可长期维护的**外贸网站制作**结果,也可以 [找我定制](https://modalcube.com),省下踩坑和返工的成本。
 
 ### 外贸建站后多久能有询盘?
 
@@ -249,6 +249,15 @@
 
 如果你想要一个 **SEO 友好、海外打开快、能稳定收询盘** 的外贸独立站,而不是花架子,欢迎找我聊聊。我用 **Next.js / WordPress** 做交付,数据自有、可迁移、长期可维护。
 
-> 📧 邮箱:xqi圈live.com　💬 微信:gav1nq　🌐 作品集 / 案例:https://gavinsolo.com
+> 📧 邮箱:xqi@live.com　💬 微信:gav1nq　🌐 作品集 / 案例:https://modalcube.com
+
+**📲 想要更系统的外贸建站 / 出海干货?** 扫码关注,新内容持续更新 👇
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><img src="assets/qr-fuwuhao.png" width="170" alt="模酷科技微信"><br><b>模酷科技 · 微信</b><br><sub>建站咨询 · 案例 · 服务对接</sub></td>
+    <td align="center" width="50%"><img src="assets/qr-gongzhonghao.png" width="170" alt="模酷科技服务号"><br><b>模酷科技 · 服务号</b><br><sub>外贸建站 · Google SEO · 出海干货</sub></td>
+  </tr>
+</table>
 
 如果这份清单帮到你,别忘了点个 Star ⭐,也欢迎 PR 一起把它做得更好。
