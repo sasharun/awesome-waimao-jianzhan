@@ -1,6 +1,6 @@
 # 外贸建站资源大全 | Awesome Waimao Website Building
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-waimao-jianzhan?style=social)](https://github.com/sasharun/awesome-waimao-jianzhan)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-waimao-jianzhan?style=social)](https://github.com/sasharun/awesome-waimao-jianzhan) ![Last update](https://img.shields.io/badge/last%20update-2026--07-blue.svg)
 
 > 一份精选并**长期更新**的**外贸建站**资源清单,聚焦**外贸网站建设、外贸网站制作、外贸网站设计**全流程。无论你想做**外贸独立站**、**询盘型 B2B 站**还是**工厂官网**,都能在这里找到趁手的**外贸建站系统**、主题模板、必备功能与插件、**外贸建站公司**与服务商、托管域名、Google SEO 与多语言方案,以及避坑指南和真实案例。面向工厂老板、贸易公司与外贸 SOHO,看完这一份,基本不用再到处翻。
 
@@ -21,7 +21,25 @@
 
 > 📧 邮箱:xqi@live.com　💬 微信:gav1nq　🌐 作品集 / 案例:https://modalcube.com
 
+开源配套：
+- [nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter) — Next.js 外贸/工厂询盘站模板
+- [dulizhan-inquiry-checklist](https://github.com/sasharun/dulizhan-inquiry-checklist) — 有流量没询盘自查清单
+
+
 下面是我整理的精选资源,长期更新,欢迎 Star ⭐ / PR。
+
+---
+
+## ⚡ 建站路线 30 秒
+
+| 目标 | 推荐 | 备注 |
+|------|------|------|
+| 快速卖货 / 测品 | Shopify | 运维最少 |
+| 内容 SEO + 可控成本 | WordPress / Woo | 要会维护 |
+| B2B 询盘 / 工厂站 | Next.js 或轻量 WP | [starter](https://github.com/sasharun/nextjs-export-starter) |
+| 华语一站式 | SHOPLINE / Shoplazza | 深度定制弱 |
+
+详细独立站工具栈 → [awesome-waimao-dulizhan](https://github.com/sasharun/awesome-waimao-dulizhan)
 
 ---
 
@@ -40,6 +58,7 @@
 - [🏢 外贸建站公司与服务商](#-外贸建站公司与服务商)
 - [📚 教程、社区与设计灵感](#-教程社区与设计灵感)
 - [❓ 常见问题(FAQ)](#-常见问题faq)
+- [🧰 补充资源包](#-补充资源包)
 - [🔗 相关清单](#-相关清单)
 - [🤝 贡献](#-贡献)
 - [📈 Star History](#-star-history)
@@ -63,6 +82,8 @@
 - 🌟 [我的建站方案选型笔记](https://modalcube.com) — 按"工厂站 / 询盘站 / 跨境 B2C"三种场景写的选型建议,选型前可以参考。
 
 ## 🛠️ 外贸建站系统与平台
+
+- 🌟 [nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter) — 开源 Next.js 询盘站，适合工厂/B2B 先上线索站。
 
 主流的**外贸建站系统**,从开源自建到托管 SaaS 都在这里。
 
@@ -212,7 +233,31 @@
 
 ---
 
+## 🧰 补充资源包
+
+### 官方 / 稳定资源
+
+- [Google SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — 外贸站 SEO 的官方基础校对表。
+- [Google 多语言 / hreflang 文档](https://developers.google.com/search/docs/specialty/international/localized-versions) — 多语言站上线前必须对照检查。
+- [Cloudflare Turnstile Docs](https://developers.cloudflare.com/turnstile/) — 表单防垃圾询盘，适合替代强打扰验证码。
+- [Google 电商站最佳实践](https://developers.google.com/search/docs/specialty/ecommerce) — 有目录、产品、价格或库存页面时，用来校对站点结构。
+
+### 可复制模板
+
+| 模板 | 直接复制的字段 |
+|---|---|
+| 外贸建站 Brief | 目标国家、目标客户、产品类目、语言版本、参考站、询盘方式、内容素材、上线时间 |
+| 页面清单 | 首页、分类页、产品页、About、认证/案例、FAQ、Contact、隐私政策、Terms |
+| 插件/应用审计 | 插件名、用途、是否必需、价格、性能影响、替代方案、续费日期、负责人 |
+| 上线检查 | GSC、GA4、站点地图、robots、hreflang、表单收信、Turnstile、备份、移动端速度 |
+
+---
+
 ## 🔗 相关清单
+
+- [询盘转化清单](https://github.com/sasharun/dulizhan-inquiry-checklist)
+
+- [Next.js 询盘 Starter](https://github.com/sasharun/nextjs-export-starter)
 
 - [出海建站与品牌出海资源大全](https://github.com/sasharun/awesome-chuhai-jianzhan)
 - [外贸独立站资源大全](https://github.com/sasharun/awesome-waimao-dulizhan)
