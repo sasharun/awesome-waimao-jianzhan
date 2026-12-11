@@ -1,30 +1,18 @@
 # 外贸建站资源大全 | Awesome Waimao Website Building
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-waimao-jianzhan?style=social)](https://github.com/sasharun/awesome-waimao-jianzhan) ![Last update](https://img.shields.io/badge/last%20update-2026--07-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-waimao-jianzhan?style=social)](https://github.com/sasharun/awesome-waimao-jianzhan) ![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)
 
 > 一份精选并**长期更新**的**外贸建站**资源清单,聚焦**外贸网站建设、外贸网站制作、外贸网站设计**全流程。无论你想做**外贸独立站**、**询盘型 B2B 站**还是**工厂官网**,都能在这里找到趁手的**外贸建站系统**、主题模板、必备功能与插件、**外贸建站公司**与服务商、托管域名、Google SEO 与多语言方案,以及避坑指南和真实案例。面向工厂老板、贸易公司与外贸 SOHO,看完这一份,基本不用再到处翻。
 
 ---
 
-## 📮 关于 & 建站服务
+## 📮 关于本清单
 
-我是 **Gavin**,**模酷科技(ModalCube)** 主理人,专注**外贸独立站 / 询盘站 / 工厂官网**建设,主力技术栈 **Next.js / WordPress**。做过不少出海建站项目,深知工厂和贸易公司最关心的是:站点能不能被 Google 搜到、能不能稳定收到询盘、海外打开快不快,而不是花哨的特效。我的原则是:结构干净、SEO 友好、长期可维护,把钱花在能带来询盘的地方。
-
-**我提供的服务:**
-
-- 🌐 **外贸独立站**:WordPress / WooCommerce 或 Next.js,数据自有、可迁移
-- 📨 **询盘站搭建**:产品页 + 询盘表单 + 反垃圾,转化导向
-- 🏭 **工厂官网 / 品牌站**:展示实力与产能,中英双语
-- 🔍 **Google SEO 基础布局**:站点结构、技术 SEO、内容框架
-- 🗣️ **多语言 / 多市场**:WPML / Polylang,hreflang 配置
-- 🚀 **部署上线**:Vercel / 海外服务器 / Cloudflare CDN 加速
-
-> 📧 邮箱:xqi@live.com　💬 微信:gav1nq　🌐 作品集 / 案例:https://modalcube.com
+由 **Gavin**（[模酷科技 ModalCube](https://modalcube.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan) 主理人，做外贸站和谷歌 SEO）维护，长期更新。下面的资源都能自己 DIY；想找人做，看文末 [需要人帮你做？](#-需要人帮你做)。
 
 开源配套：
 - [nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter) — Next.js 外贸/工厂询盘站模板
 - [dulizhan-inquiry-checklist](https://github.com/sasharun/dulizhan-inquiry-checklist) — 有流量没询盘自查清单
-
 
 下面是我整理的精选资源,长期更新,欢迎 Star ⭐ / PR。
 
@@ -45,7 +33,7 @@
 
 ## 📑 目录
 
-- [📮 关于 & 建站服务](#-关于--建站服务)
+- [📮 关于本清单](#-关于本清单)
 - [🧭 建站方案对比与选型](#-建站方案对比与选型)
 - [🛠️ 外贸建站系统与平台](#️-外贸建站系统与平台)
 - [🎨 主题模板与页面构建器](#-主题模板与页面构建器)
@@ -63,6 +51,7 @@
 - [🤝 贡献](#-贡献)
 - [📈 Star History](#-star-history)
 - [📜 License](#-license)
+- [🙋 需要人帮你做？](#-需要人帮你做)
 
 ---
 
@@ -79,7 +68,7 @@
 
 - [LoySEO 外贸建站知识库](https://loyseo.com/) — 中文外贸视角,系统拆解 WordPress、主机、SEO 与维护成本,选型前值得通读。
 - [Shopify 官方电商软件指南](https://www.shopify.com/zh/blog/ecommerce-software) — Shopify 官方对各类建站软件的横向梳理,帮你看清 SaaS 思路与边界。
-- 🌟 [我的建站方案选型笔记](https://modalcube.com) — 按"工厂站 / 询盘站 / 跨境 B2C"三种场景写的选型建议,选型前可以参考。
+- [自己建站 vs 花钱外包：算一笔账](https://modalcube.com/blog/diy-vs-outsource-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan) — 时间、钱和返工风险摆一起比，纠结要不要外包时看。
 
 ## 🛠️ 外贸建站系统与平台
 
@@ -87,7 +76,7 @@
 
 主流的**外贸建站系统**,从开源自建到托管 SaaS 都在这里。
 
-- [WordPress](https://wordpress.org/) — 全球占比超 40% 的开源 CMS,配 WooCommerce 是外贸独立站最常用组合。
+- [WordPress](https://wordpress.org/) — 开源 CMS,W3Techs 统计约 37.7% 的网站在用(2026-12),配 WooCommerce 是外贸独立站最常用组合。
 - [WooCommerce](https://woocommerce.com/) — WordPress 官方电商插件,免费开源,适合做 B2B 询盘站与跨境 B2C。
 - [Shopify](https://www.shopify.com/) — 最成熟的电商 SaaS,开箱即用、App 生态庞大,B2C 跨境首选。
 - [Shoplazza 店匠](https://www.shoplazza.com/) — 国产跨境 SaaS,支持 AI 建站、多语言多币种,适合预算有限的新手。
@@ -103,7 +92,7 @@
 - [GeneratePress](https://generatepress.com/) — 极致轻量、代码干净的主题,速度与 SEO 党的最爱。
 - [Kadence](https://www.kadencewp.com/kadence-theme/) — 现代块主题,内置模板库,搭 WooCommerce 做电商页很顺手。
 - [Blocksy](https://creativethemes.com/blocksy/) — 面向 Gutenberg 与 WooCommerce 优化的免费现代主题。
-- [Flatsome](https://flatsome.uxthemes.com/) — ThemeForest 上的常青 WooCommerce 主题,电商页面成熟、销量长期靠前。
+- [Flatsome](https://flatsome.com/) — ThemeForest 上的常青 WooCommerce 主题,电商页面成熟、销量长期靠前。
 - [WoodMart](https://woodmart.xtemos.com/) — 大量预制电商演示站、一键导入,适合快速起站。
 - [Avada](https://avada.com/) — 老牌多用途建站主题,功能全、模板多,适合一站搞定展示站。
 - [Elementor](https://elementor.com/) — 最流行的可视化拖拽页面构建器,无代码做出专业外贸首页与产品页。
@@ -118,14 +107,15 @@
 - [WP Mail SMTP](https://wpmailsmtp.com/) — 解决 WordPress 询盘邮件收不到的问题,通过正规 SMTP 把邮件发到你邮箱。
 - [Rank Math](https://rankmath.com/) — 功能全面的 SEO 插件,标题 / 元描述 / 结构化数据 / sitemap 一站配置。
 - [Yoast SEO](https://yoast.com/) — 老牌 SEO 插件,内容可读性与关键词优化引导清晰,新手友好。
-- 🌟 [我的"外贸站上线前检查清单"](https://modalcube.com) — 我交付每个站前都会跑一遍:询盘是否到邮箱、移动端、hreflang、速度、收录,照着核对能少踩很多坑。
+- [外贸独立站搭建流程与 10 项验收标准](https://modalcube.com/blog/export-website-build-process?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan) — 要准备哪些资料、4 周每周做什么、上线时逐项核对什么。
+- [dulizhan-inquiry-checklist](https://github.com/sasharun/dulizhan-inquiry-checklist) — 上线后有流量没询盘,照这份开源清单逐项自查表单、信任和速度。
 
 ## 🌍 多语言与本地化
 
 做多市场就绕不开多语言与多币种,hreflang 配错会直接伤 SEO。
 
 - [WPML](https://wpml.org/) — 企业级多语言插件,深度集成 WooCommerce,多语言 / 多币种 / hreflang 完整。
-- [Polylang](https://polylang.pro/) — 轻量免费的多语言方案,Pro 版支持 DeepL 翻译,对速度影响小。
+- [Polylang](https://polylang.pro/) — 轻量免费的多语言方案,Pro 版集成 DeepL 机器翻译(需自备 DeepL API key),对速度影响小。
 - [WooCommerce Multilingual(WCML)](https://wpml.org/documentation/related-projects/woocommerce-multilingual/) — 配合 WPML 翻译产品、分类与订单邮件,多币种按地区切换。
 - [TranslatePress](https://translatepress.com/) — 所见即所得的前端翻译插件,直接在页面上点着翻,直观易用。
 
@@ -179,7 +169,7 @@
 - [悦然跨境出海](https://www.1hxm.com/) — 提供 WordPress 成品模板与建站服务,配套大量录播课与免费模板下载。
 - [UeeShop](https://www.ueeshop.com/) — 平台自带建站与运营支持,适合想要中文一对一服务的外贸团队。
 - [Shoplazza 店匠](https://www.shoplazza.com/) — SaaS 自助 + 服务支持,支持 AI 建站快速起步。
-- 🌟 **Gavin** — 专注外贸独立站 / 询盘站 / 工厂官网,Next.js / WordPress 技术栈,数据自有、SEO 友好、长期可维护。需要定制可看 [作品集](https://modalcube.com) 或直接联系我。
+- [模酷科技 ModalCube](https://modalcube.com/waimao-jianzhan?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan) — 本清单维护者的工作室,做 Next.js 外贸询盘站 + 谷歌 SEO,价格在官网公开。
 
 ## 📚 教程、社区与设计灵感
 
@@ -197,11 +187,11 @@
 
 ### 外贸网站用什么程序做好?
 
-看目标。**以 Google SEO 拿询盘为主的 B2B / 工厂站**,首选 **WordPress + WooCommerce**:SEO 可控、数据自有、长期成本低。**想快速上线的 B2C 跨境卖家**,选 **Shopify** 更省心。要中文一对一支持就看国产 SaaS(店匠 / UeeShop)。有开发资源、追求极致性能的品牌,可考虑 Next.js 自建。拿不准可以 [联系我](https://modalcube.com) 按你的场景给建议。
+看目标。**以 Google SEO 拿询盘为主的 B2B / 工厂站**,首选 **WordPress + WooCommerce**:SEO 可控、数据自有、长期成本低。**想快速上线的 B2C 跨境卖家**,选 **Shopify** 更省心。要中文一对一支持就看国产 SaaS(店匠 / UeeShop)。有开发资源、追求极致性能的品牌,可考虑 Next.js 自建。拿不准可以 [把需求发给我](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan) 按你的场景给建议。
 
 ### 外贸建站大概多少钱?
 
-价格跨度很大。自己用 WordPress:域名约 10-20 美元/年 + 海外主机几十到一两百美元/年,主题插件可免费可付费,一年几百到几千元能搞定。Shopify 月费数十美元起 + 交易佣金 + App 费用,长期累计更高。找服务商做**外贸网站制作**则从几千到数万元不等,取决于功能、设计与多语言要求。警惕"几百元全包成品站",往往后台改不了、不利于 SEO。
+价格跨度很大。自己用 WordPress:域名约 10-20 美元/年 + 海外主机几十到一两百美元/年,主题插件可免费可付费,一年几百到几千元能搞定。Shopify 月费数十美元起 + 交易佣金 + App 费用,长期累计更高。找服务商做**外贸网站制作**则从几千到数万元不等,取决于功能、设计与多语言要求。警惕"几百元全包成品站",往往后台改不了、不利于 SEO。想看一个工厂站逐项的年度花费,可参考 [工厂外贸站一年要花多少钱](https://modalcube.com/blog/export-website-annual-cost?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan)。
 
 ### 外贸建站为什么不建议用国内服务器?
 
@@ -221,7 +211,7 @@
 
 ### 没有技术基础,能自己做外贸网站吗?
 
-能,但要投入时间。跟着 LoySEO、悦然跨境出海这类中文教程,零基础一般几天到一两周能搭出一个像样的询盘站。如果你时间宝贵、想一步到位拿到 SEO 友好且可长期维护的**外贸网站制作**结果,也可以 [找我定制](https://modalcube.com),省下踩坑和返工的成本。
+能,但要投入时间。跟着 LoySEO、悦然跨境出海这类中文教程,零基础一般几天到一两周能搭出一个像样的询盘站。如果你时间宝贵、想一步到位拿到 SEO 友好且可长期维护的**外贸网站制作**结果,也可以 [找人做](#-需要人帮你做),省下踩坑和返工的成本。
 
 ### 外贸建站后多久能有询盘?
 
@@ -263,6 +253,8 @@
 - [外贸独立站资源大全](https://github.com/sasharun/awesome-waimao-dulizhan)
 - [外贸 Google SEO 与询盘获客资源大全](https://github.com/sasharun/awesome-waimao-seo)
 - [工厂官网与制造业出海建站资源大全](https://github.com/sasharun/awesome-gongchang-website)
+- [工厂获客与制造业出海获客资源大全](https://github.com/sasharun/awesome-gongchang-huoke)
+- [找中国供应商与工厂核验资源大全](https://github.com/sasharun/awesome-china-supplier-sourcing)
 
 ---
 
@@ -290,11 +282,19 @@
 
 ---
 
-### 需要定制外贸站 / 询盘站 / 工厂站?
+## 🙋 需要人帮你做？
 
-如果你想要一个 **SEO 友好、海外打开快、能稳定收询盘** 的外贸独立站,欢迎找我聊聊。我用 **Next.js / WordPress** 做交付,数据自有、可迁移、长期可维护。
+上面的资源够你自己搭起来。不想折腾的话,模酷可以帮你做,价格公开(以[官网价格页](https://modalcube.com/jiage?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan)为准):
 
-> 📧 邮箱:xqi@live.com　💬 微信:gav1nq　🌐 作品集 / 案例:https://modalcube.com
+| 服务 | 价格 / 周期 |
+|---|---|
+| 标准外贸站(英文独立站,域名和源码归你) | 15,000 元含税,交齐资料后约 4 周上线 |
+| 老站技术整改(收录、速度、robots、sitemap 等,不重建) | 3,800 元 |
+| 谷歌 SEO 基础(月报看 Search Console 数据,可随时停) | 2,000 元/月 |
+
+> 先免费用:[查自己网站的谷歌排名](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan) · [《外包建站避坑指南》](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan)
+>
+> 联系:[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-jianzhan) · 📧 hello@modalcube.com · 💬 微信 gav1nq
 
 扫码加微信或关注公众号,有问题随时聊 👇
 
